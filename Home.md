@@ -1,0 +1,1 @@
+[Mob Selector Wiki](https://github.com/Spiderman31807/MC-Modded/wiki/mob-selector-wiki)
